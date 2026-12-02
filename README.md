@@ -1,9 +1,3 @@
-# simple_mark_calculator
-An agile project for calculating student marks, grade and CGPA
+##Version control practice
 
-#version control practice
-this project is maintained by git
-
-## Continuous Integration
-
-This project uses GitHub Actions for Continuous Integration.
+This project is maintained using git.
